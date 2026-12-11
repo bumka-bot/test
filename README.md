@@ -26,7 +26,8 @@ Jotaro x sua moglie
 Anasui x Jolyne / Jolyne x Anasui  
 Jodio x Usagi  
 Dragona x Usagi / Usagi x Dragona
-**୨୧ Coppie che preferisco evitare (NOTP)**
+**୨୧ Coppie che preferisco evitare 
+(NOTP)**
 Dio x Jonathan  
 Mista x Giorno  
 Bruno x Narancia  
